@@ -1,13 +1,13 @@
 This file is a demo for class 8. 
 
-My name is <insert name here>
+My name is Steven
 
-I want to make <insert amount here>
+I want to make 5M USD/year
 
-I want to be <insert amount here> away from Lizzo.
+I want to be 5000KM away from Lizzo
 
-I want to be a <insert job title here>
+I want to be an AI Security/DevSecOps Engineer
 
-I want to live in <insert country here>
+I want to live in a mix of Thailand, Italy, Japan, Malta, Greece, and Mongolia
 
-I want my legacy to be <insert non material desire here>
+I want my legacy to be helping those around me in my immediate family succeed in their own lives via AI
